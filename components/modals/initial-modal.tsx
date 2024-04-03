@@ -61,7 +61,7 @@ export const InitialModal = () => {
       form.reset();
       router.refresh();
       window.location.reload();
-    } catch (error) {
+    } catch (error: unknown) {
       console.error(error);
     }
   };
