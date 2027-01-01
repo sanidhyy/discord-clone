@@ -75,7 +75,7 @@
     }
   ],
   "dependencies": {
-    "@clerk/nextjs": "^4.31.5",
+    "@clerk/nextjs": "^7.15.3",
     "@clerk/themes": "^1.7.10",
     "@emoji-mart/data": "^1.2.1",
     "@emoji-mart/react": "^1.1.1",
