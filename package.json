@@ -79,7 +79,7 @@
     "@clerk/themes": "^1.7.10",
     "@emoji-mart/data": "^1.2.1",
     "@emoji-mart/react": "^1.1.1",
-    "@hookform/resolvers": "^3.10.0",
+    "@hookform/resolvers": "^7.0.37",
     "@livekit/components-react": "2.9.25",
     "@livekit/components-styles": "1.0.11",
     "@prisma/client": "^5.11.0",
